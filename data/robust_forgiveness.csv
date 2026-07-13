@@ -1,0 +1,8 @@
+forgiveness_probability,forgiving_tournament_rank,forgiving_tournament_mean,forgiving_final_share,patient_final_share,ecology_winner
+0.0,4,2.1685,0.0,0.0,Vindictive Brand
+0.1,4,2.1746,0.4702,0.5007,Patient Brand
+0.2,6,2.1616,0.6945,0.2629,Forgiving Brand
+0.33,7,2.1202,0.8588,0.0979,Forgiving Brand
+0.5,7,2.068,0.0001,0.0,Pragmatic Brand
+0.7,7,1.9869,0.0278,0.1518,Erratic Brand
+1.0,7,1.803,0.0068,0.793,Patient Brand

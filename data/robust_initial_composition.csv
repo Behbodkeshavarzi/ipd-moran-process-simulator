@@ -1,0 +1,5 @@
+initial_composition,ecology_winner,ecology_second,forgiving_final,patient_final
+equal,Forgiving Brand,Patient Brand,0.6921,0.2378
+exploiter_heavy,Patient Brand,Forgiving Brand,0.3852,0.5378
+cooperator_heavy,Forgiving Brand,Patient Brand,0.6801,0.2519
+20 random Dirichlet starts,Forgiving Brand:10|Patient Brand:8|Pragmatic Brand:1|Vindictive Brand:1,,,

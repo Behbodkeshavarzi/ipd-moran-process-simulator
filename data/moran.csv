@@ -1,0 +1,8 @@
+invader,resident,successes,trials,fixation_probability,ci_low,ci_high,mean_absorption_steps
+Pragmatic Brand,Reciprocator Brand,126,200,0.63,0.5612250134987607,0.6938750249624759,58.335
+Forgiving Brand,Reciprocator Brand,117,200,0.585,0.5157378707263818,0.6510583082675037,76.73
+Loyalist Brand,Reciprocator Brand,114,200,0.57,0.500703604055383,0.636657955116052,74.72
+Patient Brand,Reciprocator Brand,113,200,0.565,0.4957060908195921,0.6318439284110261,70.655
+Erratic Brand,Reciprocator Brand,96,200,0.48,0.4117904407948983,0.5489633994418346,61.475
+Opportunist Brand,Reciprocator Brand,51,200,0.255,0.19960402982802747,0.31963051307194984,49.26
+Vindictive Brand,Reciprocator Brand,43,200,0.215,0.16371792563672208,0.2770242977367209,48.935

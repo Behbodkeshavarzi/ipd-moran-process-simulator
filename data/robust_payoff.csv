@@ -1,0 +1,5 @@
+payoff_TRPS,ecology_winner,ecology_second,forgiving_final,patient_final,opportunist_final,vindictive_final
+"(5,3,1,0) baseline",Forgiving Brand,Patient Brand,0.8588,0.0979,0.0,0.0
+"(5,4,2,0)",Patient Brand,Forgiving Brand,0.3403,0.5866,0.0,0.0
+"(4,3,1,0)",Forgiving Brand,Patient Brand,0.4551,0.4053,0.0,0.0
+"(6,3,1,0)",Forgiving Brand,Reciprocator Brand,0.6208,0.0079,0.0,0.0

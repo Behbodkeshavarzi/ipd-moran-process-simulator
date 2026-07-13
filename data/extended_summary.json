@@ -1,0 +1,1003 @@
+{
+  "selfplay": {
+    "noise0": [
+      [
+        1,
+        "Vindictive Brand",
+        2.7755,
+        0.0161
+      ],
+      [
+        2,
+        "Reciprocator Brand",
+        2.6935,
+        0.0075
+      ],
+      [
+        3,
+        "Patient Brand",
+        2.6518,
+        0.0086
+      ],
+      [
+        4,
+        "Pragmatic Brand",
+        2.6388,
+        0.0167
+      ],
+      [
+        5,
+        "Forgiving Brand",
+        2.6299,
+        0.0085
+      ],
+      [
+        6,
+        "Loyalist Brand",
+        2.5002,
+        0.011
+      ],
+      [
+        7,
+        "Erratic Brand",
+        2.2231,
+        0.0289
+      ],
+      [
+        8,
+        "Opportunist Brand",
+        2.0402,
+        0.0222
+      ]
+    ],
+    "noise005": [
+      [
+        1,
+        "Pragmatic Brand",
+        2.3325,
+        0.0397
+      ],
+      [
+        2,
+        "Patient Brand",
+        2.3021,
+        0.0318
+      ],
+      [
+        3,
+        "Forgiving Brand",
+        2.286,
+        0.033
+      ],
+      [
+        4,
+        "Reciprocator Brand",
+        2.2418,
+        0.0567
+      ],
+      [
+        5,
+        "Erratic Brand",
+        2.2259,
+        0.0276
+      ],
+      [
+        6,
+        "Vindictive Brand",
+        2.1766,
+        0.0463
+      ],
+      [
+        7,
+        "Opportunist Brand",
+        2.1509,
+        0.0281
+      ],
+      [
+        8,
+        "Loyalist Brand",
+        2.0409,
+        0.0419
+      ]
+    ]
+  },
+  "rare_invader": [
+    {
+      "invader": "Patient Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.14209,
+      "ratio_to_neutral": 1.421,
+      "fixation_sim": 0.14367,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.13157,
+      "sim_ci_high": 0.15667,
+      "mean_absorption_steps": 33.0
+    },
+    {
+      "invader": "Loyalist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.14101,
+      "ratio_to_neutral": 1.41,
+      "fixation_sim": 0.138,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.12612,
+      "sim_ci_high": 0.15081,
+      "mean_absorption_steps": 32.0
+    },
+    {
+      "invader": "Forgiving Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.13533,
+      "ratio_to_neutral": 1.353,
+      "fixation_sim": 0.133,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.12132,
+      "sim_ci_high": 0.14562,
+      "mean_absorption_steps": 30.9
+    },
+    {
+      "invader": "Pragmatic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.11646,
+      "ratio_to_neutral": 1.165,
+      "fixation_sim": 0.11733,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.1063,
+      "sim_ci_high": 0.12934,
+      "mean_absorption_steps": 27.2
+    },
+    {
+      "invader": "Erratic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.08664,
+      "ratio_to_neutral": 0.866,
+      "fixation_sim": 0.09067,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.08091,
+      "sim_ci_high": 0.10147,
+      "mean_absorption_steps": 27.5
+    },
+    {
+      "invader": "Vindictive Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.02017,
+      "ratio_to_neutral": 0.202,
+      "fixation_sim": 0.01967,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.01528,
+      "sim_ci_high": 0.02528,
+      "mean_absorption_steps": 18.2
+    },
+    {
+      "invader": "Opportunist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 10,
+      "neutral_1_over_N": 0.1,
+      "fixation_exact": 0.01668,
+      "ratio_to_neutral": 0.167,
+      "fixation_sim": 0.01233,
+      "sim_trials": 3000,
+      "sim_ci_low": 0.00896,
+      "sim_ci_high": 0.01695,
+      "mean_absorption_steps": 17.1
+    },
+    {
+      "invader": "Patient Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.10787,
+      "ratio_to_neutral": 2.697,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Loyalist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.10681,
+      "ratio_to_neutral": 2.67,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Forgiving Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.09444,
+      "ratio_to_neutral": 2.361,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Pragmatic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.05739,
+      "ratio_to_neutral": 1.435,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Erratic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.02625,
+      "ratio_to_neutral": 0.656,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Vindictive Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.00021,
+      "ratio_to_neutral": 0.005,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Opportunist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 25,
+      "neutral_1_over_N": 0.04,
+      "fixation_exact": 0.00011,
+      "ratio_to_neutral": 0.003,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Patient Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.11878,
+      "ratio_to_neutral": 5.939,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Loyalist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.11846,
+      "ratio_to_neutral": 5.923,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Forgiving Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.09713,
+      "ratio_to_neutral": 4.857,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Pragmatic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.03506,
+      "ratio_to_neutral": 1.753,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Erratic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.00802,
+      "ratio_to_neutral": 0.401,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Opportunist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.0,
+      "ratio_to_neutral": 0.0,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Vindictive Brand",
+      "resident": "Reciprocator Brand",
+      "N": 50,
+      "neutral_1_over_N": 0.02,
+      "fixation_exact": 0.0,
+      "ratio_to_neutral": 0.0,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Loyalist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.14057,
+      "ratio_to_neutral": 14.057,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Patient Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.13906,
+      "ratio_to_neutral": 13.906,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Forgiving Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.11305,
+      "ratio_to_neutral": 11.305,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Pragmatic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.02062,
+      "ratio_to_neutral": 2.062,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Erratic Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.00137,
+      "ratio_to_neutral": 0.137,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Opportunist Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.0,
+      "ratio_to_neutral": 0.0,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    },
+    {
+      "invader": "Vindictive Brand",
+      "resident": "Reciprocator Brand",
+      "N": 100,
+      "neutral_1_over_N": 0.01,
+      "fixation_exact": 0.0,
+      "ratio_to_neutral": 0.0,
+      "fixation_sim": "",
+      "sim_trials": "",
+      "sim_ci_low": "",
+      "sim_ci_high": "",
+      "mean_absorption_steps": ""
+    }
+  ],
+  "toptwo": {
+    "epsilon": 0.05,
+    "top1": "Vindictive Brand",
+    "top2": "Opportunist Brand",
+    "mean_diff": 0.0065,
+    "ci_low": -0.0082,
+    "ci_high": 0.021,
+    "boot_p_value": 0.3718,
+    "significant_at_05": false
+  },
+  "rank_stability": [
+    {
+      "strategy": "Opportunist Brand",
+      "modal_rank": 1,
+      "modal_rank_freq": 0.525,
+      "prob_top2": 1.0,
+      "prob_bottom2": 0.0,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Vindictive Brand",
+      "modal_rank": 2,
+      "modal_rank_freq": 0.525,
+      "prob_top2": 1.0,
+      "prob_bottom2": 0.0,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Reciprocator Brand",
+      "modal_rank": 3,
+      "modal_rank_freq": 0.975,
+      "prob_top2": 0.0,
+      "prob_bottom2": 0.0,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Erratic Brand",
+      "modal_rank": 4,
+      "modal_rank_freq": 0.85,
+      "prob_top2": 0.0,
+      "prob_bottom2": 0.0,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Pragmatic Brand",
+      "modal_rank": 5,
+      "modal_rank_freq": 0.875,
+      "prob_top2": 0.0,
+      "prob_bottom2": 0.0,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Forgiving Brand",
+      "modal_rank": 6,
+      "modal_rank_freq": 0.55,
+      "prob_top2": 0.0,
+      "prob_bottom2": 0.45,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Patient Brand",
+      "modal_rank": 7,
+      "modal_rank_freq": 0.55,
+      "prob_top2": 0.0,
+      "prob_bottom2": 0.55,
+      "n_seeds": 40
+    },
+    {
+      "strategy": "Loyalist Brand",
+      "modal_rank": 8,
+      "modal_rank_freq": 1.0,
+      "prob_top2": 0.0,
+      "prob_bottom2": 1.0,
+      "n_seeds": 40
+    }
+  ],
+  "ecology_band": [
+    {
+      "strategy": "Forgiving Brand",
+      "final_share_point": 0.69208,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.86373
+    },
+    {
+      "strategy": "Patient Brand",
+      "final_share_point": 0.2378,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.44692
+    },
+    {
+      "strategy": "Reciprocator Brand",
+      "final_share_point": 0.06721,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.09583
+    },
+    {
+      "strategy": "Pragmatic Brand",
+      "final_share_point": 0.00135,
+      "final_share_ci_low": 8e-05,
+      "final_share_ci_high": 0.99978
+    },
+    {
+      "strategy": "Loyalist Brand",
+      "final_share_point": 0.00106,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.0038
+    },
+    {
+      "strategy": "Erratic Brand",
+      "final_share_point": 0.0005,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.00184
+    },
+    {
+      "strategy": "Opportunist Brand",
+      "final_share_point": 0.0,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.00216
+    },
+    {
+      "strategy": "Vindictive Brand",
+      "final_share_point": 0.0,
+      "final_share_ci_low": 0.0,
+      "final_share_ci_high": 0.00897
+    }
+  ],
+  "forgiveness": [
+    {
+      "forgiveness_probability": 0.0,
+      "forgiving_tournament_rank": 4,
+      "forgiving_tournament_mean": 2.1685,
+      "forgiving_final_share": 0.0,
+      "patient_final_share": 0.0,
+      "ecology_winner": "Vindictive Brand"
+    },
+    {
+      "forgiveness_probability": 0.1,
+      "forgiving_tournament_rank": 4,
+      "forgiving_tournament_mean": 2.1746,
+      "forgiving_final_share": 0.4702,
+      "patient_final_share": 0.5007,
+      "ecology_winner": "Patient Brand"
+    },
+    {
+      "forgiveness_probability": 0.2,
+      "forgiving_tournament_rank": 6,
+      "forgiving_tournament_mean": 2.1616,
+      "forgiving_final_share": 0.6945,
+      "patient_final_share": 0.2629,
+      "ecology_winner": "Forgiving Brand"
+    },
+    {
+      "forgiveness_probability": 0.33,
+      "forgiving_tournament_rank": 7,
+      "forgiving_tournament_mean": 2.1202,
+      "forgiving_final_share": 0.8588,
+      "patient_final_share": 0.0979,
+      "ecology_winner": "Forgiving Brand"
+    },
+    {
+      "forgiveness_probability": 0.5,
+      "forgiving_tournament_rank": 7,
+      "forgiving_tournament_mean": 2.068,
+      "forgiving_final_share": 0.0001,
+      "patient_final_share": 0.0,
+      "ecology_winner": "Pragmatic Brand"
+    },
+    {
+      "forgiveness_probability": 0.7,
+      "forgiving_tournament_rank": 7,
+      "forgiving_tournament_mean": 1.9869,
+      "forgiving_final_share": 0.0278,
+      "patient_final_share": 0.1518,
+      "ecology_winner": "Erratic Brand"
+    },
+    {
+      "forgiveness_probability": 1.0,
+      "forgiving_tournament_rank": 7,
+      "forgiving_tournament_mean": 1.803,
+      "forgiving_final_share": 0.0068,
+      "patient_final_share": 0.793,
+      "ecology_winner": "Patient Brand"
+    }
+  ],
+  "matchlength": [
+    {
+      "match_length": 50,
+      "rank1": "Vindictive Brand",
+      "rank2": "Opportunist Brand",
+      "rank3": "Reciprocator Brand",
+      "loyalist_mean": 1.9019,
+      "forgiving_mean": 2.1747
+    },
+    {
+      "match_length": 100,
+      "rank1": "Opportunist Brand",
+      "rank2": "Vindictive Brand",
+      "rank3": "Reciprocator Brand",
+      "loyalist_mean": 1.833,
+      "forgiving_mean": 2.138
+    },
+    {
+      "match_length": 200,
+      "rank1": "Opportunist Brand",
+      "rank2": "Vindictive Brand",
+      "rank3": "Reciprocator Brand",
+      "loyalist_mean": 1.7853,
+      "forgiving_mean": 2.1129
+    },
+    {
+      "match_length": 400,
+      "rank1": "Vindictive Brand",
+      "rank2": "Opportunist Brand",
+      "rank3": "Reciprocator Brand",
+      "loyalist_mean": 1.7556,
+      "forgiving_mean": 2.0981
+    }
+  ],
+  "payoff": [
+    {
+      "payoff_TRPS": "(5,3,1,0) baseline",
+      "ecology_winner": "Forgiving Brand",
+      "ecology_second": "Patient Brand",
+      "forgiving_final": 0.8588,
+      "patient_final": 0.0979,
+      "opportunist_final": 0.0,
+      "vindictive_final": 0.0
+    },
+    {
+      "payoff_TRPS": "(5,4,2,0)",
+      "ecology_winner": "Patient Brand",
+      "ecology_second": "Forgiving Brand",
+      "forgiving_final": 0.3403,
+      "patient_final": 0.5866,
+      "opportunist_final": 0.0,
+      "vindictive_final": 0.0
+    },
+    {
+      "payoff_TRPS": "(4,3,1,0)",
+      "ecology_winner": "Forgiving Brand",
+      "ecology_second": "Patient Brand",
+      "forgiving_final": 0.4551,
+      "patient_final": 0.4053,
+      "opportunist_final": 0.0,
+      "vindictive_final": 0.0
+    },
+    {
+      "payoff_TRPS": "(6,3,1,0)",
+      "ecology_winner": "Forgiving Brand",
+      "ecology_second": "Reciprocator Brand",
+      "forgiving_final": 0.6208,
+      "patient_final": 0.0079,
+      "opportunist_final": 0.0,
+      "vindictive_final": 0.0
+    }
+  ],
+  "selection": [
+    {
+      "selection_strength": 0.05,
+      "invader": "Loyalist Brand",
+      "N": 50,
+      "fixation_exact": 0.02655,
+      "ratio_to_neutral": 1.328
+    },
+    {
+      "selection_strength": 0.05,
+      "invader": "Opportunist Brand",
+      "N": 50,
+      "fixation_exact": 0.0089,
+      "ratio_to_neutral": 0.445
+    },
+    {
+      "selection_strength": 0.05,
+      "invader": "Forgiving Brand",
+      "N": 50,
+      "fixation_exact": 0.02543,
+      "ratio_to_neutral": 1.272
+    },
+    {
+      "selection_strength": 0.05,
+      "invader": "Vindictive Brand",
+      "N": 50,
+      "fixation_exact": 0.00944,
+      "ratio_to_neutral": 0.472
+    },
+    {
+      "selection_strength": 0.05,
+      "invader": "Pragmatic Brand",
+      "N": 50,
+      "fixation_exact": 0.02237,
+      "ratio_to_neutral": 1.119
+    },
+    {
+      "selection_strength": 0.05,
+      "invader": "Patient Brand",
+      "N": 50,
+      "fixation_exact": 0.02665,
+      "ratio_to_neutral": 1.333
+    },
+    {
+      "selection_strength": 0.05,
+      "invader": "Erratic Brand",
+      "N": 50,
+      "fixation_exact": 0.01826,
+      "ratio_to_neutral": 0.913
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Loyalist Brand",
+      "N": 50,
+      "fixation_exact": 0.0334,
+      "ratio_to_neutral": 1.67
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Opportunist Brand",
+      "N": 50,
+      "fixation_exact": 0.00384,
+      "ratio_to_neutral": 0.192
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Forgiving Brand",
+      "N": 50,
+      "fixation_exact": 0.03096,
+      "ratio_to_neutral": 1.548
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Vindictive Brand",
+      "N": 50,
+      "fixation_exact": 0.00436,
+      "ratio_to_neutral": 0.218
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Pragmatic Brand",
+      "N": 50,
+      "fixation_exact": 0.02433,
+      "ratio_to_neutral": 1.216
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Patient Brand",
+      "N": 50,
+      "fixation_exact": 0.0336,
+      "ratio_to_neutral": 1.68
+    },
+    {
+      "selection_strength": 0.1,
+      "invader": "Erratic Brand",
+      "N": 50,
+      "fixation_exact": 0.01682,
+      "ratio_to_neutral": 0.841
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Loyalist Brand",
+      "N": 50,
+      "fixation_exact": 0.05377,
+      "ratio_to_neutral": 2.688
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Opportunist Brand",
+      "N": 50,
+      "fixation_exact": 0.00033,
+      "ratio_to_neutral": 0.016
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Forgiving Brand",
+      "N": 50,
+      "fixation_exact": 0.04692,
+      "ratio_to_neutral": 2.346
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Vindictive Brand",
+      "N": 50,
+      "fixation_exact": 0.00046,
+      "ratio_to_neutral": 0.023
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Pragmatic Brand",
+      "N": 50,
+      "fixation_exact": 0.02842,
+      "ratio_to_neutral": 1.421
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Patient Brand",
+      "N": 50,
+      "fixation_exact": 0.05419,
+      "ratio_to_neutral": 2.71
+    },
+    {
+      "selection_strength": 0.25,
+      "invader": "Erratic Brand",
+      "N": 50,
+      "fixation_exact": 0.01371,
+      "ratio_to_neutral": 0.685
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Loyalist Brand",
+      "N": 50,
+      "fixation_exact": 0.08223,
+      "ratio_to_neutral": 4.112
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Opportunist Brand",
+      "N": 50,
+      "fixation_exact": 1e-05,
+      "ratio_to_neutral": 0.0
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Forgiving Brand",
+      "N": 50,
+      "fixation_exact": 0.06888,
+      "ratio_to_neutral": 3.444
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Vindictive Brand",
+      "N": 50,
+      "fixation_exact": 2e-05,
+      "ratio_to_neutral": 0.001
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Pragmatic Brand",
+      "N": 50,
+      "fixation_exact": 0.03203,
+      "ratio_to_neutral": 1.602
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Patient Brand",
+      "N": 50,
+      "fixation_exact": 0.08276,
+      "ratio_to_neutral": 4.138
+    },
+    {
+      "selection_strength": 0.5,
+      "invader": "Erratic Brand",
+      "N": 50,
+      "fixation_exact": 0.01075,
+      "ratio_to_neutral": 0.537
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Loyalist Brand",
+      "N": 50,
+      "fixation_exact": 0.11846,
+      "ratio_to_neutral": 5.923
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Opportunist Brand",
+      "N": 50,
+      "fixation_exact": 0.0,
+      "ratio_to_neutral": 0.0
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Forgiving Brand",
+      "N": 50,
+      "fixation_exact": 0.09713,
+      "ratio_to_neutral": 4.857
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Vindictive Brand",
+      "N": 50,
+      "fixation_exact": 0.0,
+      "ratio_to_neutral": 0.0
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Pragmatic Brand",
+      "N": 50,
+      "fixation_exact": 0.03506,
+      "ratio_to_neutral": 1.753
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Patient Brand",
+      "N": 50,
+      "fixation_exact": 0.11878,
+      "ratio_to_neutral": 5.939
+    },
+    {
+      "selection_strength": 1.0,
+      "invader": "Erratic Brand",
+      "N": 50,
+      "fixation_exact": 0.00802,
+      "ratio_to_neutral": 0.401
+    }
+  ],
+  "initial_composition": [
+    {
+      "initial_composition": "equal",
+      "ecology_winner": "Forgiving Brand",
+      "ecology_second": "Patient Brand",
+      "forgiving_final": 0.6921,
+      "patient_final": 0.2378
+    },
+    {
+      "initial_composition": "exploiter_heavy",
+      "ecology_winner": "Patient Brand",
+      "ecology_second": "Forgiving Brand",
+      "forgiving_final": 0.3852,
+      "patient_final": 0.5378
+    },
+    {
+      "initial_composition": "cooperator_heavy",
+      "ecology_winner": "Forgiving Brand",
+      "ecology_second": "Patient Brand",
+      "forgiving_final": 0.6801,
+      "patient_final": 0.2519
+    },
+    {
+      "initial_composition": "20 random Dirichlet starts",
+      "ecology_winner": "Forgiving Brand:10|Patient Brand:8|Pragmatic Brand:1|Vindictive Brand:1",
+      "ecology_second": "",
+      "forgiving_final": "",
+      "patient_final": ""
+    }
+  ]
+}

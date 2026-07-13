@@ -1,0 +1,9 @@
+strategy,modal_rank,modal_rank_freq,prob_top2,prob_bottom2,n_seeds
+Opportunist Brand,1,0.525,1.0,0.0,40
+Vindictive Brand,2,0.525,1.0,0.0,40
+Reciprocator Brand,3,0.975,0.0,0.0,40
+Erratic Brand,4,0.85,0.0,0.0,40
+Pragmatic Brand,5,0.875,0.0,0.0,40
+Forgiving Brand,6,0.55,0.0,0.45,40
+Patient Brand,7,0.55,0.0,0.55,40
+Loyalist Brand,8,1.0,0.0,1.0,40

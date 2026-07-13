@@ -1,0 +1,2 @@
+epsilon,top1,top2,mean_diff,ci_low,ci_high,boot_p_value,significant_at_05
+0.05,Vindictive Brand,Opportunist Brand,0.0065,-0.0082,0.021,0.3718,False

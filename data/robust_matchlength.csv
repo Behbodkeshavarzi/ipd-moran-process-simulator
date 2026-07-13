@@ -1,0 +1,5 @@
+match_length,rank1,rank2,rank3,loyalist_mean,forgiving_mean
+50,Vindictive Brand,Opportunist Brand,Reciprocator Brand,1.9019,2.1747
+100,Opportunist Brand,Vindictive Brand,Reciprocator Brand,1.833,2.138
+200,Opportunist Brand,Vindictive Brand,Reciprocator Brand,1.7853,2.1129
+400,Vindictive Brand,Opportunist Brand,Reciprocator Brand,1.7556,2.0981
