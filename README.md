@@ -1,13 +1,5 @@
-# NEJCS submission package (revised version)
-
 Target journal: Northeast Journal of Complex Systems (NEJCS).
 
-## Deliverables
-- `main.pdf` / `main.tex`: revised manuscript.
-- `response_to_reviewers.pdf` / `.tex`: point-by-point response to the reviewer.
-- `main_diff.pdf` / `main_diff.tex`: colour-highlighted changes vs. the original
-  (blue = added, red = removed).
-- `cover_letter_nejcs.md`, `submission_checklist.md`.
 
 ## Replication package
 - `simulation.py`: core results (leaderboards, noise sweep, ecology, equal-frequency Moran).
@@ -23,7 +15,6 @@ Target journal: Northeast Journal of Complex Systems (NEJCS).
 pip install -r requirements.txt
 python simulation.py          # core tables and figures
 python analysis_extended.py   # extended tables and figures
-latexmk -pdf main.tex         # or: pdflatex; biber main; pdflatex; pdflatex
 ```
 
 All results are deterministic given the documented seeds (base seed 2026).
